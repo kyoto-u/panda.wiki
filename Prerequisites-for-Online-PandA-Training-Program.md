@@ -2,3 +2,5 @@
 1. <a href="https://panda.ecs.kyoto-u.ac.jp" target="_blank">PandA ゲートウェイページ</a> の右上にある「ログイン/Login」ボタンをクリックします．Click on "ログイン/Login" button on [the Gateway page of PandA](https://panda.ecs.kyoto-u.ac.jp). 
 1. SPS-ID/ECS-ID でログインします．Login PandA using SPS-ID/ECS-ID.
 1. 画面上部の黒い部分に「PandA 101」ボタンが表示されている場合はそれをクリックします．表示されていない場合は，メニューからメンバシップ→参加可能なサイトを選択し，「PandA 101」の「参加」リンクをクリックします．Click on "PandA 101" in the black band on the top of screen. When you cannot see the "PandA 101", select Membership -> Joinable Site in the menu, click "Join" link around "PandA 101".
+1. 「PandA 101」サイトのメニューにある Zoom を選択します．「Join」ボタンをクリックし，Zoom を起動します．必要なソフトウエアのインストールを行って下さい．詳しくはをご覧下さい．
+1. 
